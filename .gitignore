@@ -42,7 +42,6 @@ next-env.d.ts
 .vercel
 
 # env files (secrets)
-.env
 .env*.local
 backend/.env
 
@@ -50,3 +49,4 @@ backend/.env
 backend/uploads/*
 !backend/uploads/.gitkeep
 
+config.bat
